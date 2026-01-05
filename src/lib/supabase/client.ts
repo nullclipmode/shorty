@@ -1,0 +1,9 @@
+import { createBrowserClient } from "@supabase/ssr";
+
+export function createClient() {
+  // Use placeholder values during build - will be replaced at runtime
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://placeholder.supabase.co";
+  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "placeholder-key";
+
+  return createBrowserClient(url, key);
+}

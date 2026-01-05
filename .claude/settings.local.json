@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth status:*)",
+      "Bash(gh repo create:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm view:*)",
+      "Bash(git init:*)"
+    ]
+  }
+}

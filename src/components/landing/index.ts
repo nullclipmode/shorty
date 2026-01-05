@@ -1,0 +1,13 @@
+export { Navbar } from "./navbar";
+export { HeroSection } from "./hero-section";
+export { SocialProofSection } from "./social-proof";
+export { TryItNowSection } from "./try-it-now";
+export { BuiltForTeamsSection } from "./built-for-teams";
+export { WhyShortySection } from "./why-shorty";
+export { SecurityBadgesSection } from "./security-badges";
+export { FeaturesTabsSection } from "./features-tabs";
+export { StatsSection } from "./stats-section";
+export { TestimonialSection } from "./testimonial";
+export { FAQSection } from "./faq-section";
+export { FinalCTASection } from "./final-cta";
+export { Footer } from "./footer";
